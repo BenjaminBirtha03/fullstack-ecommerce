@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthas Fruchtoase</title>
+    <link rel="icon" type="image/x-icon" href="images/logo_bf.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    
+</head>
+<body>
+
+    <div class="top-right-buttons">
+        <a href="warenkorb.html" class="button"><i class="fa-solid fa-cart-shopping"></i> Warenkorb</a>
+        <a href="login.html" class="button"><i class="fa-solid fa-users"></i> Login</a>
+    </div>
+    
+
+
+    <div class="content">
+
+        <div class="head1">
+            <h1>Birthas Fruchtoase</h1>
+        </div>
+
+        <div class="open_close"></div>
+        
+            <nav>
+            <img src="images/logo_bf.png" alt="" width="120vw" style="margin-left: 0.5vw; border: 2px solid #000000; border-radius: 80px;">
+            <a class="navitem" href="index.html"><i class="fa-solid fa-shop"></i> Startseite</a> 
+            <a class="navitem" href="ueber_uns.html"><i class="fa-solid fa-circle-info"></i> Über uns</a> 
+            </nav>
+            
+
+        <div class="center">
+            <p>Qualität an erster Stelle </p>
+            <img src="images/Laden_skizze.png" alt="" width="150vw" style="margin-left: 20px;">
+
+        </div>
+
+        <!--pop_message-->
+        <div id="offerModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Heutiges Angebot</h2>
+                <p id="offerText">10% Rabatt auf alle Orangen!</p>
+            </div>
+        </div>
+
+        <div class="produkt">
+            <input id="searchBar" onkeyup="searchItems()" placeholder="Nach vorrätigem Obst/Gemüse suchen...">
+            <div id="productGrid" class="product-grid"></div>
+        </div>
+    </div>
+
+    <footer>
+        
+        <p class="footerlinks">Kontakt: <a href="mailto:test@gmail.com">test@gmail.com</a></p>
+        <a class="footerlinks" href="datenschutz.html">
+            <span class="footerlinks"> Datenschutz</span>
+        </a>
+        <a class="footerlinks" href="impressum.html">
+            <span class="footerlinks"> Impressum</span>
+        </a>
+        <p>&copy; 2025 Birthas Fruchtoase. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="logoutButton.js"></script>
+    <script src="cartAdd.js"></script>
+</body>
+</html>

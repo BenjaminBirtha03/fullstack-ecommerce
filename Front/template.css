@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poetsen+One&display=swap');
+
+nav {
+    display: flex;
+}
+
+nav a {
+    border: 2px solid #000000;
+    border-radius: 8px;
+    padding: 10px;
+    font-family: "Poetsen One";
+    color: black;
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    width: fit-content;
+    height: fit-content;
+    align-self: flex-end;
+    margin-left: 2%;
+    margin-right: 2%;
+    gap: 8px;
+}
+
+.navitem:hover {
+    text-decoration: underline;
+    transform: scale(1.2);
+    background-color: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #fcf8ee, #f5f3ef); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
+
+}
+
+.head1 {
+    font-family: "Poetsen One";
+}
+
+.container {
+    flex: 1;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+footer {
+    margin-top: auto;
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+}
+.footerlinks {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+.footerlinks:hover {
+    color: #555;
+}
+
+
+/* CSS für die Buttons oben rechts */
+.top-right-buttons {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.button {
+    background: #8c8c8c;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: "Poetsen One";
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s ease;
+}
+
+.button:hover {
+    background: #6f6f6f;
+    color: #fff;
+}

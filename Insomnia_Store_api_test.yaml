@@ -1,0 +1,231 @@
+type: collection.insomnia.rest/5.0
+name: Store_api_test
+meta:
+  id: wrk_8e7dab95f58a4fe48112c0924a67becc
+  created: 1723916771162
+  modified: 1756641292502
+  description: ""
+collection:
+  - url: https://localhost:8443/api/login
+    name: login
+    meta:
+      id: req_c3e133270c65424d980947127092a5d5
+      created: 1728675936257
+      modified: 1756595246558
+      isPrivate: false
+      description: ""
+      sortKey: -1756323819730
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "name": "aa",
+            "password": "aa"
+        }
+    parameters:
+      - id: pair_2d591d0a628249f491dec7209bd54390
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/10.0.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://localhost:8443/cart/items
+    name: cart_all_items (logged_in)
+    meta:
+      id: req_ea37cdc752da4bfd9db5d47939bd25f1
+      created: 1728682142269
+      modified: 1756595083129
+      isPrivate: false
+      description: ""
+      sortKey: -1756323819705
+    method: POST
+    headers:
+      - name: User-Agent
+        value: insomnia/10.0.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://localhost:8443/api/test/verify-token
+    name: verify-token+ (logged_in / or manual)
+    meta:
+      id: req_93b5529f42ea489ea78b954f106222e4
+      created: 1728689155895
+      modified: 1756595466068
+      isPrivate: false
+      description: ""
+      sortKey: -1728689155895
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/10.0.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://localhost:8443/cart/add
+    name: cart_add (logged_in)
+    meta:
+      id: req_08d0682d53a849f5a657fdfaa3a5a5a5
+      created: 1756323819630
+      modified: 1756595450743
+      isPrivate: false
+      description: ""
+      sortKey: -1756323819692.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "idproduct": 1,
+          "quantity": 2
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.5.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://localhost:8443/cart/clear
+    name: cart_clear (logged_in)
+    meta:
+      id: req_9a3d2eb54b534e85816e16d3b688d909
+      created: 1756574207624
+      modified: 1756595454384
+      isPrivate: false
+      description: ""
+      sortKey: -1756323819680
+    method: POST
+    headers:
+      - name: User-Agent
+        value: insomnia/11.5.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://localhost:8443/cart/allProducts
+    name: cart_all_prodcuts
+    meta:
+      id: req_ba920e346c8d4f10a88fb38c2afc3618
+      created: 1756574271177
+      modified: 1756596287343
+      isPrivate: false
+      description: ""
+      sortKey: -1756574271177
+    method: GET
+    body:
+      mimeType: multipart/form-data
+    headers:
+      - name: Content-Type
+        value: multipart/form-data
+      - name: User-Agent
+        value: insomnia/11.5.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://localhost:8443/api/logout
+    name: logout
+    meta:
+      id: req_72ebcfc81d3e44e1839be20d0cbfb450
+      created: 1756595495402
+      modified: 1756595512115
+      isPrivate: false
+      description: ""
+      sortKey: -1756323819717.5
+    method: POST
+    headers:
+      - name: User-Agent
+        value: insomnia/11.5.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_e8acf21185cab7f78fa5301c193b33cec9689b4a
+    created: 1756322916501
+    modified: 1756597716974
+  cookies:
+    - key: JWT
+      value: eyJraWQiOiJNRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVVSVdwaFdvQURmZVB2a2NWbEY1TVM1N3ZUMklNOFY2V093Vnh5anVoWVppRTNOQWpCNFA3Ym1nMFA4NktCNmRNQmFEbUhNcXZabU5kVnFpQWJlQ0tHQT09IiwidHlwIjoiSldUIiwiYWxnIjoiRVMyNTYifQ.eyJpc3MiOiJhdXRoMCIsInVzZXJJZCI6OCwidXNlcm5hbWUiOiJhYSJ9.TILuBdIFmOgbRbOXHifnFQPPnvuKOLm5ZYWzqWG2laFFID_tTrkyQEILMxnLja2klwgFQpfGRzAEBeagZr87JA
+      maxAge: 3600
+      domain: localhost
+      path: /
+      secure: true
+      httpOnly: true
+      hostOnly: true
+      creation: 2025-08-27T19:37:04.713Z
+      lastAccessed: 2025-08-30T23:48:36.974Z
+      sameSite: none
+      id: 4e56f6a6-d63c-4a88-b53f-a87204cf2a25
+    - key: JSESSIONID
+      value: F38FB644F3D1CA59732C27771925115D
+      domain: localhost
+      path: /
+      secure: true
+      httpOnly: true
+      hostOnly: true
+      creation: 2025-08-30T14:43:35.025Z
+      lastAccessed: 2025-08-30T23:05:27.237Z
+      id: f20188d2-3bbc-402e-ac40-8b42805c2a8c
+    - key: JWT
+      value: eyJraWQiOiJNRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVVSVdwaFdvQURmZVB2a2NWbEY1TVM1N3ZUMklNOFY2V093Vnh5anVoWVppRTNOQWpCNFA3Ym1nMFA4NktCNmRNQmFEbUhNcXZabU5kVnFpQWJlQ0tHQT09IiwidHlwIjoiSldUIiwiYWxnIjoiRVMyNTYifQ.eyJpc3MiOiJhdXRoMCIsInVzZXJJZCI6OCwidXNlcm5hbWUiOiJhYSJ9.u7E4XhoqAm8mO9K3rs-aj01p9BRlK8ACyL7DhiT9-qbj509GfDyy54I276YKKiSEhpCI-dBjQjf-9RUzNfpG1w
+      maxAge: 3600
+      domain: 192.168.178.81
+      path: /
+      secure: true
+      httpOnly: true
+      hostOnly: true
+      creation: 2025-08-30T23:04:11.543Z
+      lastAccessed: 2025-08-30T23:04:11.543Z
+      sameSite: none
+      id: cb58f12a-ad3c-4bcc-9b97-11d2fc0f2b10
+environments:
+  name: Base Environment
+  meta:
+    id: env_e8acf21185cab7f78fa5301c193b33cec9689b4a
+    created: 1723916771163
+    modified: 1756322916440
+    isPrivate: false

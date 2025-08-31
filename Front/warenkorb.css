@@ -1,0 +1,100 @@
+.cart {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fcf8ee;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart-table th, .cart-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-table th {
+    background-color: #f5f3ef;
+    font-weight: bold;
+}
+
+.cart-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.cart-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.button {
+    background-color: #f5f3ef;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #333;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: "Poetsen One";
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #ddd;
+    border-color: #ccc;
+}
+
+.remove-item {
+    background-color: #f5f3ef;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #333;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.remove-item:hover {
+    background-color: #ddd;
+    border-color: #ccc;
+}
+
+.continue-shopping, .checkout {
+    background-color: #f5f3ef;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #333;
+    padding: 10px 20px;
+    font-family: "Poetsen One";
+    cursor: pointer;
+}
+
+.continue-shopping:hover, .checkout:hover {
+    background-color: #ddd;
+    border-color: #ccc;
+}
+
+
+
+#cartTotal { text-align:right; font-weight:bold; margin-top:12px; }
+.cart-table td, .cart-table th { vertical-align:middle; }
+
+.cart-table img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 8px;
+}
